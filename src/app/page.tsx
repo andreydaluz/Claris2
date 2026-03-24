@@ -1,3 +1,4 @@
+import Navigation from "@/components/Navigation";
 import HeroSection from "@/components/HeroSection";
 import IntroSection from "@/components/IntroSection";
 import ConceptSection from "@/components/ConceptSection";
@@ -12,6 +13,7 @@ import Footer from "@/components/Footer";
 export default function Home() {
   return (
     <main>
+      <Navigation />
       <HeroSection />
       <IntroSection />
       <ConceptSection />

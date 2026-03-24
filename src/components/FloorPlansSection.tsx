@@ -102,8 +102,12 @@ export default function FloorPlansSection() {
           ))}
         </div>
 
-        {/* Content */}
-        <div className={`grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12 items-start fade-in-up delay-400 ${isVisible ? "visible" : ""}`}>
+        {/* Content with smooth tab transition */}
+        <div
+          key={plan.id}
+          className={`grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12 items-start fade-in-up delay-400 ${isVisible ? "visible" : ""}`}
+          style={{ animation: "fadeSlide 0.5s ease-out" }}
+        >
           {/* Image — takes 3/5 width */}
           <div className="lg:col-span-3 relative">
             <div className="relative aspect-[4/3] rounded-sm overflow-hidden bg-sand-100 border border-sand-200">
@@ -116,7 +120,6 @@ export default function FloorPlansSection() {
                   backgroundRepeat: "no-repeat",
                 }}
               />
-              {/* PLACEHOLDER */}
               <div className="absolute inset-0 flex items-center justify-center">
                 <span className="bg-white/80 backdrop-blur-sm px-4 py-2 rounded text-warm-400 text-sm">
                   {plan.title}

@@ -39,6 +39,8 @@ const blocks = [
   },
 ];
 
+const delayClasses = ["delay-200", "delay-300", "delay-400"];
+
 export default function IntroSection() {
   const [ref, isVisible] = useIntersectionObserver(0.1);
 
@@ -46,8 +48,11 @@ export default function IntroSection() {
     <section
       id="sobre"
       ref={ref}
-      className="relative section-padding bg-sand-50"
+      className="relative section-padding bg-sand-50 -mt-16 md:-mt-20 pt-24 md:pt-28"
     >
+      {/* Decorative top element */}
+      <div className="absolute top-8 left-1/2 -translate-x-1/2 w-12 h-px bg-gold-400 opacity-40" />
+
       <div className="max-w-5xl mx-auto text-center">
         {/* Title */}
         <h2
@@ -82,7 +87,7 @@ export default function IntroSection() {
               className={`group p-8 md:p-10 bg-white rounded-sm border border-sand-200
                 hover:border-gold-300 hover:shadow-lg
                 transition-all duration-500 ease-out
-                fade-in-up delay-${(i + 2) * 100} ${isVisible ? "visible" : ""}`}
+                fade-in-up ${delayClasses[i]} ${isVisible ? "visible" : ""}`}
             >
               <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-sand-100 text-gold-500 mb-6 group-hover:bg-gold-500 group-hover:text-white transition-colors duration-400">
                 {block.icon}
