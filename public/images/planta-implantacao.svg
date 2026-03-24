@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="750" viewBox="0 0 1000 750">
+  <rect width="1000" height="750" fill="#f5f0ea"/>
+  <rect x="100" y="80" width="800" height="590" fill="#e8e0d4" rx="8"/>
+  <!-- Simplified masterplan blocks -->
+  <rect x="150" y="120" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="230" y="120" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="310" y="120" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="390" y="120" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="470" y="120" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="550" y="120" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="150" y="200" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="230" y="200" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="310" y="200" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="390" y="200" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="470" y="200" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="550" y="200" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="650" y="120" width="200" height="200" fill="#c8c3bb" rx="4"/>
+  <text x="750" y="225" text-anchor="middle" fill="#706a62" font-family="Georgia" font-size="14">Lazer</text>
+  <rect x="150" y="320" width="700" height="4" fill="#bfab95" rx="2"/>
+  <rect x="150" y="360" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="230" y="360" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="310" y="360" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="390" y="360" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="470" y="360" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="550" y="360" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="650" y="360" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <rect x="730" y="360" width="60" height="40" fill="#d4c8b8" rx="2"/>
+  <text x="500" y="520" text-anchor="middle" fill="#9e9890" font-family="Georgia" font-size="18">Implantação  99 casas</text>
+</svg>

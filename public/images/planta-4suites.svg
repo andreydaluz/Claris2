@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="750" viewBox="0 0 1000 750">
+  <rect width="1000" height="750" fill="#f5f0ea"/>
+  <rect x="50" y="50" width="900" height="650" fill="none" stroke="#d4c8b8" stroke-width="2"/>
+  <line x1="350" y1="50" x2="350" y2="700" stroke="#d4c8b8" stroke-width="1.5"/>
+  <line x1="650" y1="50" x2="650" y2="700" stroke="#d4c8b8" stroke-width="1.5"/>
+  <line x1="50" y1="400" x2="900" y2="400" stroke="#d4c8b8" stroke-width="1.5"/>
+  <rect x="80" y="80" width="220" height="270" fill="#e8e0d4" rx="2"/>
+  <rect x="380" y="80" width="220" height="270" fill="#e8e0d4" rx="2"/>
+  <rect x="680" y="80" width="220" height="270" fill="#e8e0d4" rx="2"/>
+  <rect x="80" y="440" width="520" height="220" fill="#e8e0d4" rx="2"/>
+  <rect x="680" y="440" width="220" height="220" fill="#e8e0d4" rx="2"/>
+  <text x="500" y="375" text-anchor="middle" fill="#9e9890" font-family="Georgia" font-size="18">Planta 4 Suítes  580m²</text>
+</svg>
